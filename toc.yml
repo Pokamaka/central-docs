@@ -1,4 +1,9 @@
-- name: pit-infrastructure
-  href: pit-infrastructure/
-- name: cardsystem
-  href: cardsystem/
+- name: Библиотеки
+  items:
+    - name: Инфраструктурный пакет
+      href: pit-infrastructure/toc.yml
+
+- name: СРУБ
+  items:
+    - name: Карточная платформа
+      href: cardsystem/toc.yml
