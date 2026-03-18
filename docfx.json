@@ -6,20 +6,35 @@
         },
         {
           "files": ["**/*.md", "**/toc.yml"],
+          "exclude": ["**/api/**"],
           "src": "src/pit-infrastructure",
           "dest": "pit-infrastructure"
         },
         {
           "files": ["**/*.md", "**/toc.yml"],
+          "exclude": ["**/api/**"],
           "src": "src/cardsystem",
           "dest": "cardsystem"
         }
       ],
+      "resource": [
+        {
+          "files": ["images/**"]
+        }
+      ],
       "dest": "_site",
       "globalMetadata": {
-        "_appTitle": "Документация — Protei",
-        "_enableSearch": true
-      }
+        "_appTitle": "Документация разработки",
+        "_appName": "PIT Documents",
+        "_appLogoPath": "images/logo.svg",
+        "_appFaviconPath": "images/logo.svg",
+        "_enableSearch": true,
+        "_disableContribution": true,
+        "_lang": "ru",
+        "_enableMermaid": true,
+        "_appFooter": "© 2026 ПРОТЕЙ Ай-Ти-Инжиниринг — Documents | <a href='https://git.pit.protei.ru/documents/central-docs'>GitLab</a>"
+      },
+      "template": ["default", "modern", "templates/material"]
     }
   }
   

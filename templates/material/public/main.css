@@ -1,0 +1,303 @@
+/* === PROTEI Brand Guideline === */
+/* Основной шрифт: Roboto (Light, Regular, Medium, Bold) */
+/* Дополнительный шрифт: Roboto Flex (заголовки) */
+/* Палитра: Аква #0BA1DD, Лазурный #0380FF, Белый, Чёрный */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:wght@500;900&display=swap');
+
+:root {
+  /* Фирменные цвета ПРОТЕЙ */
+  --protei-aqua: #0BA1DD;
+  --protei-azure: #0380FF;
+  --protei-white: #FFFFFF;
+  --protei-black: #000000;
+
+  /* Bootstrap overrides */
+  --bs-font-sans-serif: 'Roboto', sans-serif;
+  --bs-link-color-rgb: 3, 128, 255;
+  --bs-link-hover-color-rgb: 11, 161, 221;
+  --bs-border-radius: 10px;
+  --border-radius-button: 40px;
+  --card-box-shadow: 0 1px 2px 0 #3d41440f, 0 1px 3px 1px #3d414429;
+
+  /* Alert палитра (на основе фирменных цветов) */
+  --material-yellow-light: #e6dfbf;
+  --material-yellow-dark: #5a5338;
+  --material-blue-light: #c4d9f1;
+  --material-blue-dark: #383e5a;
+  --material-red-light: #f1c4c4;
+  --material-red-dark: #5a3838;
+  --material-warning-header: #f57f171a;
+  --material-warning-background: #f6e8bd;
+  --material-warning-background-dark: #57502c;
+  --material-info-header: rgba(11, 161, 221, 0.1);
+  --material-info-background: #e1f4fd;
+  --material-info-background-dark: #2c4557;
+  --material-danger-header: #d32f2f1a;
+  --material-danger-background: #ffebee;
+  --material-danger-background-dark: #572c2c;
+}
+
+/* === HEADINGS === */
+/* Roboto Flex для заголовков h1-h3 (акцидентный по брендбуку) */
+h1 {
+  font-family: 'Roboto Flex', 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+}
+
+h2 {
+  font-family: 'Roboto Flex', 'Roboto', sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.8;
+}
+
+h3 {
+  font-family: 'Roboto Flex', 'Roboto', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+h5 {
+  font-size: 14px;
+  padding: 10px 0px;
+}
+
+article h2,
+article h3,
+article h4 {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+article h4 {
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--protei-aqua);
+}
+
+/* === IMAGES === */
+img {
+  border-radius: var(--bs-border-radius);
+  box-shadow: var(--card-box-shadow);
+}
+
+/* === NAVBAR === */
+.navbar-brand > img,
+.navbar .icon-logo {
+  box-shadow: none;
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Светлая тема: белый фон навбара, лазурные акценты */
+[data-bs-theme='light'] nav.navbar {
+  background-color: var(--protei-white);
+  border-bottom: 2px solid var(--protei-aqua);
+}
+
+/* Тёмная тема */
+[data-bs-theme='dark'] nav.navbar {
+  background-color: #1a1a2e;
+  border-bottom: 2px solid var(--protei-azure);
+}
+
+.navbar-nav > li > a {
+  border-radius: var(--border-radius-button);
+  transition: 200ms;
+}
+
+.navbar-nav a.nav-link:focus,
+.navbar-nav a.nav-link:hover {
+  background-color: rgba(11, 161, 221, 0.1);
+  color: var(--protei-azure);
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: var(--protei-azure);
+}
+
+/* === SEARCH AND FILTER === */
+input.form-control {
+  border-radius: var(--border-radius-button);
+}
+
+input.form-control:focus {
+  border-color: var(--protei-aqua);
+  box-shadow: 0 0 0 0.2rem rgba(11, 161, 221, 0.25);
+}
+
+form.filter {
+  margin: 0.3rem;
+}
+
+/* === ALERTS === */
+.alert {
+  padding: 0;
+  border: none;
+  box-shadow: var(--card-box-shadow);
+}
+
+.alert > p {
+  padding: 0.2rem 0.7rem 0.7rem 1rem;
+}
+
+.alert > ul {
+  margin-bottom: 0;
+  padding: 5px 40px;
+}
+
+.alert > h5 {
+  padding: 0.5rem 0.7rem 0.7rem 1rem;
+  border-radius: var(--bs-border-radius) var(--bs-border-radius) 0 0;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.alert-info {
+  color: var(--material-blue-dark);
+  background-color: var(--material-info-background);
+}
+
+[data-bs-theme='dark'] .alert-info {
+  color: var(--material-blue-light);
+  background-color: var(--material-info-background-dark);
+}
+
+.alert-info > h5 {
+  background-color: var(--material-info-header);
+}
+
+.alert-warning {
+  color: var(--material-yellow-dark);
+  background-color: var(--material-warning-background);
+}
+
+[data-bs-theme='dark'] .alert-warning {
+  color: var(--material-yellow-light);
+  background-color: var(--material-warning-background-dark);
+}
+
+.alert-warning > h5 {
+  background-color: var(--material-warning-header);
+}
+
+.alert-danger {
+  color: var(--material-red-dark);
+  background-color: var(--material-danger-background);
+}
+
+[data-bs-theme='dark'] .alert-danger {
+  color: var(--material-red-light);
+  background-color: var(--material-danger-background-dark);
+}
+
+.alert-danger > h5 {
+  background-color: var(--material-danger-header);
+}
+
+/* === CODE HIGHLIGHT === */
+code {
+  border-radius: var(--bs-border-radius);
+  margin: 4px 2px;
+  box-shadow: var(--card-box-shadow);
+}
+
+/* === LINKS — фирменный лазурный === */
+a {
+  color: var(--protei-azure);
+  transition: color 200ms;
+}
+
+a:hover {
+  color: var(--protei-aqua);
+}
+
+/* === DARK THEME — Protei Brand Adaptation === */
+
+/* Фирменные цвета осветлённые для контраста на тёмном фоне */
+[data-bs-theme='dark'] {
+  --protei-aqua: #2FBAE8;
+  --protei-azure: #3D9AFF;
+  --bs-link-color-rgb: 61, 154, 255;
+  --bs-link-hover-color-rgb: 47, 186, 232;
+}
+
+/* Ссылки */
+[data-bs-theme='dark'] a {
+  color: var(--protei-azure);
+}
+
+[data-bs-theme='dark'] a:hover {
+  color: var(--protei-aqua);
+}
+
+/* Навбар */
+[data-bs-theme='dark'] nav.navbar {
+  background-color: #1a1a2e;
+  border-bottom: 2px solid var(--protei-azure);
+}
+
+[data-bs-theme='dark'] .navbar-nav a.nav-link:focus,
+[data-bs-theme='dark'] .navbar-nav a.nav-link:hover {
+  background-color: rgba(61, 154, 255, 0.15);
+  color: var(--protei-aqua);
+}
+
+[data-bs-theme='dark'] .navbar-nav .nav-link.active,
+[data-bs-theme='dark'] .navbar-nav .nav-link.show {
+  color: var(--protei-aqua);
+}
+
+/* Таблицы */
+[data-bs-theme='dark'] table {
+  border-color: #2a2a3e;
+}
+
+[data-bs-theme='dark'] table thead th {
+  background-color: #1a1a2e;
+  border-bottom: 2px solid var(--protei-azure);
+}
+
+[data-bs-theme='dark'] table tbody tr:hover {
+  background-color: rgba(61, 154, 255, 0.05);
+}
+
+/* h4 подчёркивание */
+[data-bs-theme='dark'] article h4 {
+  border-bottom-color: var(--protei-azure);
+}
+
+/* Код */
+[data-bs-theme='dark'] code {
+  background-color: #1e1e2e;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+}
+
+/* Инпуты */
+[data-bs-theme='dark'] input.form-control:focus {
+  border-color: var(--protei-azure);
+  box-shadow: 0 0 0 0.2rem rgba(61, 154, 255, 0.25);
+}
+
+/* Sidebar active item */
+[data-bs-theme='dark'] .nav-item.active > a,
+[data-bs-theme='dark'] .toc .nav-link.active {
+  color: var(--protei-aqua);
+  border-left-color: var(--protei-azure);
+}
+
+/* Footer */
+[data-bs-theme='dark'] footer {
+  border-top: 1px solid #2a2a3e;
+}
