@@ -6,13 +6,11 @@
         },
         {
           "files": ["**/*.md", "**/toc.yml"],
-          "exclude": ["**/api/**"],
           "src": "src/pit-infrastructure",
           "dest": "pit-infrastructure"
         },
         {
           "files": ["**/*.md", "**/toc.yml"],
-          "exclude": ["**/api/**"],
           "src": "src/cardsystem",
           "dest": "cardsystem"
         }
