@@ -37,7 +37,7 @@ fetch-docs:
         git clone --depth 1 \
           --filter=blob:none \
           --sparse \
-          "https://oauth2:${CI_JOB_TOKEN}@${GITLAB_HOST}/$repo.git" \
+          "https://oauth2:${DOCS_GIT_TOKEN}@${GITLAB_HOST}/$repo.git" \
           "tmp/$PROJECT_NAME"
         cd "tmp/$PROJECT_NAME"
         git sparse-checkout set docs
@@ -53,7 +53,7 @@ fetch-docs:
   artifacts:
     paths:
       - src/
-    expire_in: 1 hour
+    expire_in: 1 hoci
 
 # ==============================================================================
 # 2. BUILD
