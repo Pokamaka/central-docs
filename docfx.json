@@ -1,0 +1,25 @@
+{
+    "build": {
+      "content": [
+        {
+          "files": ["*.md", "toc.yml"]
+        },
+        {
+          "files": ["**/*.md", "**/toc.yml"],
+          "src": "src/pit-infrastructure",
+          "dest": "pit-infrastructure"
+        },
+        {
+          "files": ["**/*.md", "**/toc.yml"],
+          "src": "src/cardsystem",
+          "dest": "cardsystem"
+        }
+      ],
+      "dest": "_site",
+      "globalMetadata": {
+        "_appTitle": "Документация — Protei",
+        "_enableSearch": true
+      }
+    }
+  }
+  
