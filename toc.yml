@@ -7,3 +7,5 @@
   items:
     - name: Карточная платформа
       href: src/cardsystem/
+    - name: BPM Engine
+      href: src/bpm-engine/

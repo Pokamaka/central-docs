@@ -15,7 +15,14 @@
           "exclude": ["**/api/**"],
           "src": "src/cardsystem",
           "dest": "cardsystem"
+        },
+        {
+          "files": ["**/*.md", "**/toc.yml"],
+          "exclude": ["**/api/**"],
+          "src": "src/bpm-engine",
+          "dest": "bpm-engine"
         }
+        
       ],
       "resource": [
         {
