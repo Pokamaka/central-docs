@@ -1,7 +1,9 @@
 # 📚 Central Docs — Централизованная документация
 
 [![pipeline](https://git.pit.protei.ru/documents/central-docs/badges/main/pipeline.svg)](https://git.pit.protei.ru/documents/central-docs/-/pipelines)
-[![pages](https://git.pit.protei.ru/documents/central-docs/-/badges/main/pipeline.svg)](https://pages.pit.protei.ru/central-docs)
+[![Pages](https://badge.pit.protei.ru/badge/pages-online-0BA1DD?style=flat-square&logo=gitlab)](https://pages.pit.protei.ru/central-docs)
+[![DocFX](https://badge.pit.protei.ru/badge/docfx-2.78.3-0380FF?style=flat-square)](https://dotnet.github.io/docfx/)
+[![License](https://badge.pit.protei.ru/badge/license-proprietary-0BA1DD?style=flat-square)](LICENSE.md)
 
 
 Агрегатор документации всех проектов компании на базе [DocFX](https://dotnet.github.io/docfx/).  
