@@ -1,9 +1,9 @@
 - name: Библиотеки
   items:
     - name: Инфраструктурный пакет
-      href: src/pit-infrastructure/toc.yml
+      href: src/pit-infrastructure/
 
 - name: СРУБ
   items:
     - name: Карточная платформа
-      href: src/cardsystem/toc.yml
+      href: src/cardsystem/
