@@ -3,7 +3,7 @@ export default {
     iconLinks: [
       {
         icon: 'gitlab',
-        href: 'https://git.pit.protei.ru/libraries/pit-infrastructure',
+        href: 'https://git.pit.protei.ru/documents/central-docs',
         title: 'GitLab'
       }
     ],
