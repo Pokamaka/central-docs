@@ -135,6 +135,8 @@ docs/
 | :-- | :-- |
 | PIT Infrastructure | [libraries/pit-infrastructure](https://git.pit.protei.ru/libraries/pit-infrastructure) |
 | Card System | [safe-city/coreapi/cardsystem](https://git.pit.protei.ru/safe-city/coreapi/cardsystem) |
+| BPM Engine | [safe-city/coreapi/bpm-engine](https://git.pit.protei.ru/safe-city/coreapi/bpm-engine) |
+
 
 
 
