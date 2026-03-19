@@ -30,6 +30,11 @@
         }
       ],
       "dest": "_site",
+      "markdownEngineProperties": {
+        "markdigExtensions": ["Abbreviations", "DefinitionLists"],
+        "alerts": true
+      },
+      "allowCustomMarkup": true,
       "globalMetadata": {
         "_appTitle": "Документация разработки",
         "_appName": "PIT Documents",
