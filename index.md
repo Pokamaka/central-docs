@@ -1,42 +1,31 @@
----
-_layout: landing
----
-
 # 📚 Документация разработки
 
 Централизованный портал технической документации проектов **ПРОТЕЙ Ай-Ти-Инжиниринг**.
 
-<div class="card-grid">
+---
 
-<div class="card">
-  <div class="card-header">🏗️ Библиотеки</div>
-  <div class="card-body">
-    <h3><a href="pit-infrastructure/">PIT Infrastructure</a></h3>
-    <p>Полнофункциональный инфраструктурный NuGet-пакет для .NET 8 приложений.
-    Единая точка входа — весь production-ready стек.</p>
-    <div class="card-tags">
-      <span class="tag">.NET 8</span>
-      <span class="tag">NuGet</span>
-      <span class="tag">C#</span>
-    </div>
-  </div>
-</div>
+## 🏗️ Библиотеки
 
-<div class="card">
-  <div class="card-header">🏙️ Safe City</div>
-  <div class="card-body">
-    <h3><a href="cardsystem/">Card System</a></h3>
-    <p>Корпоративная платформа управления карточками: обращения, происшествия,
-    заявки. CRUD с EAV, версионированием и полным аудитом.</p>
-    <div class="card-tags">
-      <span class="tag">.NET 8</span>
-      <span class="tag">PostgreSQL</span>
-      <span class="tag">Docker</span>
-    </div>
-  </div>
-</div>
+### [PIT Infrastructure](pit-infrastructure/)
+Полнофункциональный инфраструктурный NuGet-пакет для .NET 8 приложений.
+Единая точка входа — весь production-ready стек.
 
-</div>
+`.NET 8` · `NuGet` · `C#`
+
+---
+
+## 🏙️ СРУБ
+
+### [Card System](cardsystem/)
+Корпоративная платформа управления карточками: обращения, происшествия, заявки.
+CRUD с EAV, версионированием и полным аудитом.
+
+`.NET 8` · `PostgreSQL` · `Docker`
+
+### [BPM Enige](bpm-engine/)
+BPM Engine — лёгкий движок оркестрации бизнес-процессов на .NET 8. Автоматизирует многошаговые операции: создание карточек, ожидание внешних событий, маршрутизацию по условиям и публикацию уведомлений.
+
+`.NET 8` · `PostgreSQL` · `Docker` · `Rabbit MQ`
 
 ---
 
