@@ -1,0 +1,9 @@
+# История изменений
+
+## [2026-03-19]
+### Добавлено
+- Инициализация централизованного портала документации
+- Добавлен проект [`PIT Infrastructure`](https://pages.pit.protei.ru/central-docs-710539/pit-infrastructure/articles/quick-start.html) ([libraries/pit-infrastructure](https://git.pit.protei.ru/libraries/pit-infrastructure))
+- Добавлен проект [`CardSystem`](https://pages.pit.protei.ru/central-docs-710539/cardsystem/articles/general/architecture.html) ([safe-city/coreapi/cardsystem](https://git.pit.protei.ru/safe-city/coreapi/cardsystem))
+- Добавлен проект [`BPM Engine`](https://pages.pit.protei.ru/central-docs-710539/bpm-engine/articles/index.html) ([safe-city/coreapi/bpm-engine](https://git.pit.protei.ru/safe-city/coreapi/bpm-engine))
+- Настроена групповая навигация: Библиотеки / Safe City
