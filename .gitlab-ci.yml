@@ -70,6 +70,7 @@ build-docs:
     policy: pull-push
   before_script:
     - export PATH="$PATH:$HOME/.dotnet/tools"
+    - dotnet nuget add source "https://nuget.pit.protei.ru/nuget" -n "local" --store-password-in-clear-text || true
     - dotnet tool list -g | grep docfx || dotnet tool install -g docfx --version ${DOCFX_VERSION}
   script:
     - docfx build docfx.json --log Verbose
