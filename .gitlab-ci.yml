@@ -61,7 +61,6 @@ fetch-docs:
 build-docs:
   stage: build
   variables:
-    DOTNET_CLI_HOME: "/tmp/.dotnet-$CI_JOB_ID"
     DOTNET_SKIP_FIRST_TIME_EXPERIENCE: "1"
     DOTNET_CLI_TELEMETRY_OPTOUT: "1"
     DOTNET_NOLOGO: "1"
@@ -69,6 +68,7 @@ build-docs:
     - job: fetch-docs
       artifacts: true
   before_script:
+    - export DOTNET_CLI_HOME="$CI_PROJECT_DIR/.dotnet-home"
     - export PATH="$PATH:$DOTNET_CLI_HOME/.dotnet/tools"
     - dotnet nuget add source "https://nuget.pit.protei.ru/nuget" -n "local" --store-password-in-clear-text || true
     - dotnet tool install -g docfx --version ${DOCFX_VERSION}
