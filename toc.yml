@@ -5,6 +5,8 @@
 
 - name: СРУБ
   items:
+    - name: API Gateway
+      href: src/api-gateway/
     - name: Карточная платформа
       href: src/cardsystem/
     - name: BPM Engine

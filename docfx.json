@@ -21,6 +21,12 @@
           "exclude": ["**/api/**"],
           "src": "src/bpm-engine",
           "dest": "bpm-engine"
+        },
+        {
+          "files": ["**/*.md", "**/toc.yml"],
+          "exclude": ["**/api/**"],
+          "src": "src/api-gateway",
+          "dest": "api-gateway"
         }
         
       ],
