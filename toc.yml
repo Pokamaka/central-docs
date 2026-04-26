@@ -11,3 +11,8 @@
       href: src/cardsystem/
     - name: BPM Engine
       href: src/bpm-engine/
+
+- name: СРУБ GEO
+  items:
+    - name: Address Service
+      href: src/address-service/

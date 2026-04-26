@@ -27,7 +27,14 @@
           "exclude": ["**/api/**"],
           "src": "src/api-gateway",
           "dest": "api-gateway"
+        },
+        {
+          "files": ["**/*.md", "**/toc.yml"],
+          "exclude": ["**/api/**"],
+          "src": "src/address-service",
+          "dest": "address-service"
         }
+        
         
       ],
       "resource": [

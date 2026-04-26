@@ -2,3 +2,4 @@ libraries/pit-infrastructure
 safe-city/coreapi/cardsystem
 safe-city/coreapi/bpm-engine
 safe-city/coreapi/api-gateway
+safe-city/geo/addressservice
